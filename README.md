@@ -24,5 +24,6 @@ The goal was to create a clean layout that highlights camera products, improves 
 UI design completed in Figma.  
 Frontend development (HTML/CSS) can be implemented in the next phase.
 
-## 📌 Author
-Sneha S
+## 📌 Link:
+https://www.figma.com/proto/zOB7ej1N0NGHMHkHjqHjSx/CAMERA-STORE?node-id=2-25&t=vfrvkLk6c9XCzTqj-1
+
